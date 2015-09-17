@@ -1,1 +1,1 @@
-Welcome to the QPathEdit wiki!
+[Documentation](https://Skycoder42.github.io/QPathEdit)
