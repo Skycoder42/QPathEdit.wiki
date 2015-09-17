@@ -1,1 +1,1 @@
-[Documentation](https://Skycoder42.github.io/QPathEdit)
+ Check the documentation hosted at [https://Skycoder42.github.io/QPathEdit](https://Skycoder42.github.io/QPathEdit)
